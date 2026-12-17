@@ -235,49 +235,12 @@ Next Page
 
 </section>
 
-<footer>
-
-<div class="footer-links">
-
-<a href="index.html">
-Home
-</a>
-
-<a href="contents.html">
-Contents
-</a>
-
-<a href="closingthoughts.html">
-Closing Thoughts
-</a>
-
-<a href="prayerofcommitment.html">
-Prayer
-</a>
-
-<a href="abouttheauthor.html">
-Author
-</a>
-
-</div>
-
-<div class="web-design">
-
-Designed by
-
-<a href="http://brad-hobbswd.github.io/brad-hobbswd" target="_blank">
-Brad Hobbs Web Design
-</a>
-
-<br>
-
-<a href="https://www.facebook.com/profile.php?id=61580865290507" target="_blank">
-Facebook
-</a>
-
-</div>
-
-</footer>
+<div id="site-shared-footer"></div>
+<script>
+fetch("footer.html")
+  .then(response => response.text())
+  .then(markup => { document.getElementById("site-shared-footer").innerHTML = markup; });
+</script>
 
 </body>
 </html>
